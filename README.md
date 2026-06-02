@@ -1,5 +1,7 @@
 # 2026 Introduction to stock assessment training
 
+1st - 5th June 2026, Copenhagen
+
 ## Agenda
 
 **Monday​**
